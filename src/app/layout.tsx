@@ -47,7 +47,7 @@ export default function RootLayout({
       <body className="min-h-full flex flex-col font-sans bg-white text-slate-900 selection:bg-primary selection:text-white">
         <ModalProvider>
           <Header />
-          <main className="flex-grow">{children}</main>
+          <main className="flex-grow relative z-0">{children}</main>
           <Footer />
         </ModalProvider>
       </body>

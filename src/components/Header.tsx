@@ -24,6 +24,7 @@ export default function Header({ onOpenQuote, onOpenSearch, activePath = "" }: H
     pathname.startsWith("/products") ? "products" :
     pathname.startsWith("/brands") ? "brands" :
     pathname.startsWith("/services") ? "services" :
+    pathname.startsWith("/projects") ? "projects" :
     pathname.startsWith("/calculator") ? "calculator" :
     pathname.startsWith("/blog") ? "blog" :
     pathname.startsWith("/about") ? "about" :
@@ -49,7 +50,7 @@ export default function Header({ onOpenQuote, onOpenSearch, activePath = "" }: H
   const isHome = pathname === "/";
 
   return (
-    <header className="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200/80 transition-all">
+    <header className="sticky top-0 z-50 bg-white border-b border-slate-200/80 shadow-xs transition-all">
       <div className="max-w-[1400px] mx-auto px-6 sm:px-10">
         <div className="flex items-center justify-between h-20">
 
@@ -88,7 +89,10 @@ export default function Header({ onOpenQuote, onOpenSearch, activePath = "" }: H
             >
               Services
             </Link>
-            <Link href="/#projects" className="hover:text-primary transition-colors">
+            <Link
+              href="/projects"
+              className={`hover:text-primary transition-colors ${active === "projects" ? "text-primary font-bold" : ""}`}
+            >
               Projects
             </Link>
             {isHome ? (
@@ -201,9 +205,9 @@ export default function Header({ onOpenQuote, onOpenSearch, activePath = "" }: H
               Services
             </Link>
             <Link
-              href="/#projects"
+              href="/projects"
               onClick={() => setIsMobileMenuOpen(false)}
-              className="block py-1.5 text-slate-800 hover:text-primary transition-colors"
+              className={`block py-1.5 transition-colors ${active === "projects" ? "text-primary font-bold" : "text-slate-800 hover:text-primary"}`}
             >
               Projects
             </Link>

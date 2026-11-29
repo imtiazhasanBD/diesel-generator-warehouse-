@@ -455,7 +455,7 @@ export default function ServicesPage() {
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-10 sm:mb-14 gap-6">
           <div className="space-y-2">
             <div className="inline-flex items-center gap-2.5 text-xs sm:text-[13px] font-bold text-slate-900 tracking-tight">
-              <span className="w-10 h-[4px] bg-primary rounded-sm inline-block" />
+              <span className="w-8 h-[3.5px] bg-primary rounded-sm inline-block" />
               <span>Full Lifecycle Capabilities</span>
             </div>
             <div className="font-mono text-xs text-slate-400 font-bold uppercase tracking-widest">
@@ -673,7 +673,7 @@ export default function ServicesPage() {
         {/* Header */}
         <div className="text-center max-w-2xl mx-auto mb-12 sm:mb-16">
           <div className="inline-flex items-center gap-2.5 text-xs sm:text-[13px] font-bold text-slate-900 tracking-tight mb-2 justify-center">
-            <span className="w-10 h-[4px] bg-primary rounded-sm inline-block" />
+            <span className="w-8 h-[3.5px] bg-primary rounded-sm inline-block" />
             <span>Guaranteed Uptime</span>
           </div>
           <div className="font-mono text-xs text-slate-400 font-bold uppercase tracking-widest mb-3">
@@ -802,7 +802,7 @@ export default function ServicesPage() {
         <div className="max-w-[1080px] mx-auto px-6 sm:px-10">
           <div className="text-center max-w-xl mx-auto mb-12 sm:mb-16">
             <div className="inline-flex items-center gap-2.5 text-xs sm:text-[13px] font-bold text-slate-900 tracking-tight mb-2 justify-center">
-              <span className="w-10 h-[4px] bg-primary rounded-sm inline-block" />
+              <span className="w-8 h-[3.5px] bg-primary rounded-sm inline-block" />
               <span>Technical FAQ</span>
             </div>
             <div className="font-mono text-xs text-slate-400 font-bold uppercase tracking-widest mb-3">

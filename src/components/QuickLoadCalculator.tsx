@@ -880,7 +880,7 @@ export default function QuickLoadCalculator({ onOpenQuote }: QuickLoadCalculator
         {/* Section Header matching the site's typography & primary color */}
         <div className="mb-6 sm:mb-8">
           <div className="inline-flex items-center gap-2.5 text-xs sm:text-[13px] font-bold text-slate-900 tracking-tight mb-2">
-            <span className="w-10 h-[4px] bg-primary rounded-xs inline-block" />
+            <span className="w-8 h-[3.5px] bg-primary rounded-sm inline-block" />
             <span>Free Load Calculator</span>
           </div>
           <h2 className="font-heading text-2xl sm:text-4xl lg:text-5xl font-bold text-slate-950 tracking-tight leading-tight">

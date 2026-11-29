@@ -6,6 +6,7 @@ import { motion, AnimatePresence, useScroll, useSpring, useTransform } from "mot
 import { useModal } from "@/context/ModalContext";
 import HeroKineticTypography from "@/components/HeroKineticTypography";
 import QuickLoadCalculator from "@/components/QuickLoadCalculator";
+import MarqueeTicker from "@/components/MarqueeTicker";
 import { PRODUCTS, PRODUCTS_BY_SLUG, FEATURED_SUPPLY_SLUGS, PRICE_DIRECTORY_CATEGORIES } from "@/data/products";
 import { BLOG_POSTS } from "@/data/blogs";
 import {
@@ -585,124 +586,30 @@ export default function Home() {
           </div>
         </section>
 
-        {/* =========================================================
-             PREVIOUS HERO SECTION (HIDDEN AS REQUESTED)
-             ========================================================= */}
-        <section id="hero-previous" className="hidden relative bg-[#F4F4F6] text-slate-950 border-b border-slate-200">
+        {/* Full-Bleed Video Banner with Controls (Right Below Hero Content) */}
+        <div className="relative w-full h-[420px] sm:h-[520px] lg:h-[620px] overflow-hidden bg-slate-950 border-t border-slate-200 hidden">
+          <video
+            ref={videoRef}
+            autoPlay
+            loop
+            muted={isMuted}
+            playsInline
+            poster="/assets/images/hero-gen.jpg"
+            className="w-full h-full object-cover brightness-[0.78] contrast-[1.08] saturate-[0.95]"
+            onPlay={() => setIsPlaying(true)}
+            onPause={() => setIsPlaying(false)}
+          >
+            <source src="/assets/videos/hero-video.mp4" type="video/mp4" />
+          </video>
 
-          {/* Subtle Vertical Architectural Grid Lines */}
-          <div className="absolute inset-0 max-w-[1400px] mx-auto px-6 sm:px-10 pointer-events-none z-0 hidden lg:block">
-            <div className="w-full h-full grid grid-cols-4 border-x border-slate-200/60">
-              <div className="border-r border-slate-200/60 h-full" />
-              <div className="border-r border-slate-200/60 h-full" />
-              <div className="border-r border-slate-200/60 h-full" />
-              <div className="h-full" />
-            </div>
-          </div>
+          {/* Cinematic Ambient Scrim & Vignette for Readability */}
+          <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-black/40 pointer-events-none" />
+          <div className="absolute inset-0 bg-black/20 pointer-events-none" />
 
-          <div className="relative z-10 max-w-[1400px] mx-auto px-6 sm:px-10 pt-8 pb-8 sm:pt-12 sm:pb-10">
-
-            {/* Top Pill Badge */}
-            <div className="inline-flex items-center gap-2.5 text-xs sm:text-[13px] font-bold text-slate-900 tracking-tight">
-              <span className="w-10 h-[4px] bg-primary rounded-sm inline-block" />
-              <span>Direct Diesel Generator Warehouse Stock & Engineering</span>
-            </div>
-
-            {/* 2-Column Main Hero Grid */}
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
-
-              {/* Left Column: Giant Bold Headline */}
-              <div className="lg:col-span-7">
-                <h1 className="font-heading text-4xl sm:text-6xl lg:text-7xl font-bold tracking-tight text-slate-950 leading-[1.02]">
-                  From raw <span className="text-primary">energy</span><br />
-                  to uninterrupted<br />
-                  production
-                </h1>
-              </div>
-
-              {/* Right Column: // SINCE - 2005 // + Description + CTA */}
-              <div className="lg:col-span-5 space-y-5 lg:pt-2">
-                <div className="font-mono text-xs text-slate-400 font-bold uppercase tracking-widest">
-                  // SINCE - 2005 //
-                </div>
-                <p className="text-sm sm:text-base text-slate-600 leading-relaxed max-w-lg font-normal">
-                  We deliver end-to-end power generation solutions from heavy diesel genset assembly and soundproof canopy fabrication to synchronized ATS backup engineered for quality, efficiency, and on-time delivery.
-                </p>
-                <div>
-                  <a
-                    href="#capabilities"
-                    className="framer-btn-dark cursor-pointer"
-                  >
-                    <span>Explore our capabilities</span>
-                    <div className="btn-arrow-box">
-                      <ArrowRight className="w-4 h-4 text-white" />
-                    </div>
-                  </a>
-                </div>
-              </div>
-
-            </div>
-
-            {/* Bottom Meta Info Strip */}
-            <div className="mt-8 sm:mt-10 pt-6 border-t border-slate-200 grid grid-cols-3 items-center text-xs text-slate-500 font-mono">
-              <div className="text-left font-sans font-medium text-slate-600">
-                Based in: <strong className="text-slate-950 font-semibold">Dhaka, Bangladesh</strong>
-              </div>
-              <div className="text-center font-bold tracking-widest text-[11px] text-slate-400 flex items-center justify-center gap-2">
-                <span>SCROLL DOWN</span>
-                <ArrowDown className="w-3.5 h-3.5 text-primary" />
-              </div>
-              <div className="text-right">
-                23.8103° N, 90.4125° E
-              </div>
-            </div>
-
-          </div>
-
-          {/* Full-Bleed Video Banner with Controls (Right Below Hero Content) */}
-          <div className="relative w-full h-[420px] sm:h-[520px] lg:h-[620px] overflow-hidden bg-slate-950 border-t border-slate-200">
-            <video
-              ref={videoRef}
-              autoPlay
-              loop
-              muted={isMuted}
-              playsInline
-              poster="/assets/images/hero-gen.jpg"
-              className="w-full h-full object-cover brightness-[0.78] contrast-[1.08] saturate-[0.95]"
-              onPlay={() => setIsPlaying(true)}
-              onPause={() => setIsPlaying(false)}
-            >
-              <source src="/assets/videos/hero-video.mp4" type="video/mp4" />
-            </video>
-
-            {/* Cinematic Ambient Scrim & Vignette for Readability */}
-            <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-black/40 pointer-events-none" />
-            <div className="absolute inset-0 bg-black/20 pointer-events-none" />
-
-            {/* Kinetic Typography Layer */}
-            <HeroKineticTypography videoRef={videoRef} isPlaying={isPlaying} />
-
-            {/* Video Controls (Floating Bottom Right) */}
-            {/* <div className="absolute bottom-6 right-6 sm:bottom-8 sm:right-8 z-30 flex items-center gap-2">
-              <button
-                onClick={togglePlay}
-                className="w-10 h-10 rounded-sm bg-black/65 backdrop-blur-md border border-white/20 text-white flex items-center justify-center hover:bg-black/90 transition-all cursor-pointer shadow-lg"
-                aria-label="Toggle Video Playback"
-              >
-                {isPlaying ? <Pause className="w-4 h-4 text-white" /> : <Play className="w-4 h-4 text-white ml-0.5" />}
-              </button>
-              <button
-                onClick={toggleMute}
-                className="w-10 h-10 rounded-sm bg-black/65 backdrop-blur-md border border-white/20 text-white flex items-center justify-center hover:bg-black/90 transition-all cursor-pointer shadow-lg"
-                aria-label="Toggle Video Sound"
-              >
-                {isMuted ? <VolumeX className="w-4 h-4 text-white" /> : <Volume2 className="w-4 h-4 text-white" />}
-              </button>
-            </div> */}
-          </div>
-
-        </section>
-
+          {/* Kinetic Typography Layer */}
+          <HeroKineticTypography videoRef={videoRef} isPlaying={isPlaying} />
+        </div>
+        
         {/* =========================================================
              SECTION 2: WHO WE ARE & 4-ELEMENT CIRCULAR ROW
              ========================================================= */}
@@ -719,77 +626,58 @@ export default function Home() {
             >
               <div className="lg:col-span-4 flex flex-col items-start">
                 {/* Pill Badge */}
-                <div className="inline-flex items-center gap-2.5 text-xs sm:text-[13px] font-bold text-slate-900 tracking-tight">
-                  <span className="w-10 h-[4px] bg-primary rounded-sm inline-block" />
+                <div className="inline-flex items-center gap-2.5 text-xs sm:text-[13px] font-bold text-slate-900 tracking-tight mb-2.5">
+                  <span className="w-8 h-[3.5px] bg-primary rounded-sm inline-block" />
                   <span>Who we are</span>
                 </div>
+                <div className="font-mono text-xs text-slate-400 font-bold uppercase tracking-widest mb-4">
+                  // WHO WE ARE //
+                </div>
 
-                {/* Staggered 4-Portrait Team Collage - Centered on Mobile */}
-                <div className="mt-9 relative w-fit mx-auto lg:mx-0 isolate">
-                  {/* Top-Right Orange Sparkle Rays */}
-                  <svg
-                    className="absolute -top-6 right-5 w-8 h-6 text-primary pointer-events-none"
-                    viewBox="0 0 36 28"
-                    fill="none"
-                    aria-hidden="true"
-                  >
-                    <path
-                      d="M8 21L6 8M18 19L22 5M24 23L33 15"
-                      stroke="currentColor"
-                      strokeWidth="2.4"
-                      strokeLinecap="round"
-                    />
-                  </svg>
-
-                  <div className="flex items-start relative">
-                    <div className="w-[68px] h-[112px] mt-5 rounded-tl-[18px] rounded-tr-[6px] rounded-br-[6px] rounded-bl-[14px] border-[2.5px] border-white shadow-[0_6px_18px_rgba(15,23,42,0.08)] overflow-hidden relative z-10 bg-slate-100">
+                {/* Team Avatar Cluster + 10+ Experts Badge */}
+                <div className="flex items-center gap-3.5 mb-5 mx-auto lg:mx-0">
+                  <div className="flex items-center -space-x-2.5">
+                    <div className="w-11 h-11 rounded-full border-2 border-white overflow-hidden shadow-xs bg-slate-200 shrink-0">
                       <img
                         src="/assets/images/team-1.jpg"
                         alt="Engineering specialist"
-                        className="w-full h-full object-cover object-top"
+                        className="w-full h-full object-cover"
                       />
                     </div>
-
-                    <div className="w-[98px] h-[152px] -ml-3.5 rounded-tl-[22px] rounded-tr-[10px] rounded-br-[22px] rounded-bl-[10px] border-[3px] border-white shadow-[0_12px_28px_rgba(15,23,42,0.14)] overflow-hidden relative z-30 bg-slate-100">
+                    <div className="w-11 h-11 rounded-full border-2 border-white overflow-hidden shadow-xs bg-slate-200 shrink-0">
                       <img
                         src="/assets/images/team-2.jpg"
                         alt="Lead power engineer"
-                        className="w-full h-full object-cover object-top"
+                        className="w-full h-full object-cover"
                       />
                     </div>
-
-                    <div className="w-[68px] h-[112px] -ml-2 mt-4 rounded-tl-[8px] rounded-tr-[16px] rounded-br-[12px] rounded-bl-[8px] border-[2.5px] border-white shadow-[0_6px_18px_rgba(15,23,42,0.08)] overflow-hidden relative z-20 bg-slate-100">
+                    <div className="w-11 h-11 rounded-full border-2 border-white overflow-hidden shadow-xs bg-slate-200 shrink-0">
                       <img
                         src="/assets/images/team-3.jpg"
                         alt="Technical operations engineer"
-                        className="w-full h-full object-cover object-top"
+                        className="w-full h-full object-cover"
                       />
                     </div>
-
-                    <div className="w-[48px] h-[68px] -ml-1.5 mt-7 rounded-tl-[6px] rounded-tr-[12px] rounded-br-[10px] rounded-bl-[6px] border-[2.5px] border-white shadow-[0_4px_12px_rgba(15,23,42,0.08)] overflow-hidden relative z-10 bg-slate-100">
+                    <div className="w-11 h-11 rounded-full border-2 border-white overflow-hidden shadow-xs bg-slate-200 shrink-0">
                       <img
                         src="/assets/images/team-4.jpg"
                         alt="Field support engineer"
-                        className="w-full h-full object-cover object-top"
+                        className="w-full h-full object-cover"
                       />
                     </div>
                   </div>
 
-                  {/* Overlapping 10+ Experts Badge */}
-                  <div className="absolute -bottom-3 right-0 z-20 w-[74px] h-[68px] rounded-[16px] bg-gradient-to-br from-primary to-primary-dark border-[2.5px] border-white shadow-[0_10px_24px_rgba(224,5,1,0.35)] flex flex-col items-center justify-center text-white">
-                    <span className="font-heading text-[22px] font-extrabold leading-none tracking-tight">
-                      10+
-                    </span>
-                    <span className="text-[11px] font-medium leading-tight mt-0.5 opacity-95">
-                      Experts
-                    </span>
+                  {/* 10+ Experts Accent Badge */}
+                  <div className="px-3 py-1.5 rounded-sm bg-gradient-to-br from-primary to-primary-dark text-white border border-red-600 shadow-sm flex flex-col items-center justify-center shrink-0">
+                    <span className="font-heading text-sm font-extrabold leading-none tracking-tight">10+</span>
+                    <span className="text-[9px] font-bold leading-tight uppercase tracking-wider opacity-95 mt-0.5">Experts</span>
                   </div>
                 </div>
 
-                {/* Bottom Caption with Vertical Orange Bar - Centered on Mobile */}
-                <div className="mt-8 flex items-stretch gap-3 mx-auto lg:mx-0">
-                  <span className="w-[3px] rounded-full bg-primary shrink-0" />
-                  <p className="font-heading text-[18px] sm:text-[19px] font-bold text-[#11141A] leading-[1.25] tracking-[-0.02em]">
+                {/* Bottom Caption with Vertical Primary Red Bar */}
+                <div className="flex items-stretch gap-3 mx-auto lg:mx-0">
+                  <span className="w-[3.5px] bg-primary rounded-sm shrink-0" />
+                  <p className="font-heading text-[18px] sm:text-[19px] font-bold text-slate-950 leading-[1.25] tracking-tight">
                     Team of passionate
                     <br />
                     professionals
@@ -809,13 +697,13 @@ export default function Home() {
 
                 <div className="flex flex-wrap items-center gap-6 pt-2">
                   <a href="#capabilities" className="framer-btn-dark cursor-pointer">
-                    <span>Learn more about us</span>
+                    <span className="font-heading font-bold text-xs uppercase tracking-wider">Learn more about us</span>
                     <div className="btn-arrow-box">
                       <ArrowRight className="w-3.5 h-3.5 text-white" />
                     </div>
                   </a>
 
-                  <a href="#products" className="inline-flex items-center gap-2 text-sm font-medium text-primary hover:text-primary-hover transition-colors cursor-pointer">
+                  <a href="#products" className="inline-flex items-center gap-2 text-xs font-bold font-heading uppercase tracking-wider text-primary hover:text-primary-hover transition-colors cursor-pointer">
                     <span>Download brochure</span>
                     <Download className="w-4 h-4" />
                   </a>
@@ -884,12 +772,15 @@ export default function Home() {
 
             {/* Header matching exact reference screenshot */}
             <div className="flex flex-col md:flex-row md:items-end justify-between mb-14 lg:mb-16 gap-6">
-              <div className="space-y-4">
+              <div className="space-y-2">
                 <div className="inline-flex items-center gap-2.5 text-xs sm:text-[13px] font-bold text-slate-900 tracking-tight">
-                  <span className="w-10 h-[4px] bg-primary rounded-sm inline-block" />
+                  <span className="w-8 h-[3.5px] bg-primary rounded-sm inline-block" />
                   <span>Our Capabilities</span>
                 </div>
-                <h2 className="font-heading text-4xl sm:text-5xl lg:text-6xl font-bold text-slate-950 tracking-tight leading-[1.08]">
+                <div className="font-mono text-xs text-slate-400 font-bold uppercase tracking-widest mb-1">
+                  // OUR CAPABILITIES //
+                </div>
+                <h2 className="font-heading text-3xl sm:text-4xl lg:text-[46px] font-bold text-slate-950 tracking-[-0.025em] leading-[1.08]">
                   Scalable <span className="text-primary">capabilities</span><br />
                   for every challenge
                 </h2>
@@ -899,7 +790,7 @@ export default function Home() {
                 onClick={() => openQuoteForLocation("All Divisions")}
                 className="framer-btn-dark self-start md:self-auto cursor-pointer"
               >
-                <span>Explore all capabilities</span>
+                <span className="font-heading font-bold text-xs uppercase tracking-wider">Explore all capabilities</span>
                 <div className="btn-arrow-box">
                   <ArrowRight className="w-4 h-4 text-white" />
                 </div>
@@ -1087,7 +978,7 @@ export default function Home() {
             <div className="grid grid-cols-1 lg:grid-cols-4 gap-4 sm:gap-8 items-start mb-8 sm:mb-12 lg:mb-16">
               {/* Col 1: Badge */}
               <div className="inline-flex items-center gap-2.5 text-xs sm:text-[13px] font-bold tracking-tight text-white">
-                <span className="w-10 h-[4px] bg-primary rounded-sm inline-block" />
+                <span className="w-8 h-[3.5px] bg-primary rounded-sm inline-block" />
                 <span>What we manufacture</span>
               </div>
 
@@ -1354,7 +1245,7 @@ export default function Home() {
             <div className="flex flex-col sm:flex-row sm:items-end justify-between mb-10 sm:mb-14 gap-6">
               <div className="space-y-3">
                 <div className="inline-flex items-center gap-2.5 text-xs sm:text-[13px] font-bold text-slate-900 tracking-tight">
-                  <span className="w-10 h-[4px] bg-primary rounded-sm inline-block" />
+                  <span className="w-8 h-[3.5px] bg-primary rounded-sm inline-block" />
                   <span>What we supply</span>
                 </div>
                 <h2 className="font-heading text-2xl sm:text-4xl lg:text-5xl font-bold text-slate-950 tracking-tight">
@@ -1454,7 +1345,7 @@ export default function Home() {
             {/* Clean Section Header (No description, matching site style) */}
             <div className="mb-8 sm:mb-12">
               <div className="inline-flex items-center gap-2.5 text-xs sm:text-[13px] font-bold text-slate-900 tracking-tight mb-2">
-                <span className="w-10 h-[4px] bg-primary rounded-sm inline-block" />
+                <span className="w-8 h-[3.5px] bg-primary rounded-sm inline-block" />
                 <span>Price Catalog</span>
               </div>
               <h2 className="font-heading text-2xl sm:text-4xl lg:text-[42px] font-bold text-slate-950 tracking-tight">
@@ -1524,7 +1415,7 @@ export default function Home() {
             <div className="flex flex-col sm:flex-row sm:items-end justify-between mb-10 sm:mb-14 gap-5">
               <div className="space-y-3">
                 <div className="inline-flex items-center gap-2.5 text-xs sm:text-[13px] font-bold text-slate-900 tracking-tight">
-                  <span className="w-10 h-[4px] bg-primary rounded-sm inline-block" />
+                  <span className="w-8 h-[3.5px] bg-primary rounded-sm inline-block" />
                   <span>How It Works</span>
                 </div>
                 <h2 className="font-heading text-2xl sm:text-4xl lg:text-[44px] font-bold text-[#141518] tracking-[-0.03em] leading-[1.12]">
@@ -1919,7 +1810,7 @@ export default function Home() {
             <div className="flex flex-col sm:flex-row sm:items-end justify-between mb-8 lg:mb-10 gap-4">
               <div className="space-y-3">
                 <div className="inline-flex items-center gap-2.5 text-xs sm:text-[13px] font-bold text-slate-900 tracking-tight">
-                  <span className="w-10 h-[4px] bg-primary rounded-sm inline-block" />
+                  <span className="w-8 h-[3.5px] bg-primary rounded-sm inline-block" />
                   <span>Real-world success</span>
                 </div>
                 <h2 className="font-heading text-2xl sm:text-4xl lg:text-[40px] font-bold text-[#141518] tracking-[-0.03em] leading-[1.08]">
@@ -2153,7 +2044,7 @@ export default function Home() {
             >
               {/* Pill Badge */}
               <div className="inline-flex items-center gap-2.5 text-xs sm:text-[13px] font-bold tracking-tight text-white">
-                <span className="w-10 h-[4px] bg-primary rounded-sm inline-block" />
+                <span className="w-8 h-[3.5px] bg-primary rounded-sm inline-block" />
                 <span>Open a Conversation</span>
               </div>
 
@@ -2244,7 +2135,7 @@ export default function Home() {
                 {/* Badge with extending hairline */}
                 <div className="flex items-center gap-4 mb-6">
                   <div className="inline-flex items-center gap-2.5 text-xs sm:text-[13px] font-bold text-slate-900 tracking-tight">
-                    <span className="w-10 h-[4px] bg-primary rounded-sm inline-block" />
+                    <span className="w-8 h-[3.5px] bg-primary rounded-sm inline-block" />
                     <span>Build on Trust</span>
                   </div>
                   <div className="h-px flex-1 bg-gradient-to-r from-slate-200/80 to-transparent" />
@@ -2404,7 +2295,7 @@ export default function Home() {
             <div className="flex flex-col sm:flex-row sm:items-end justify-between mb-8 sm:mb-12 gap-4 sm:gap-6">
               <div className="space-y-3 sm:space-y-4">
                 <div className="inline-flex items-center gap-2.5 text-xs sm:text-[13px] font-bold text-slate-900 tracking-tight">
-                  <span className="w-10 h-[4px] bg-primary rounded-sm inline-block" />
+                  <span className="w-8 h-[3.5px] bg-primary rounded-sm inline-block" />
                   <span>Insights & Article</span>
                 </div>
                 <h2 className="font-heading text-2xl sm:text-5xl lg:text-[46px] font-bold text-[#141518] tracking-[-0.03em] leading-[1.08]">

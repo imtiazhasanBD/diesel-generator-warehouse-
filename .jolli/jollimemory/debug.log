@@ -112,3 +112,25 @@
 [2026-11-23T16:18:21.300Z] INFO  [McpProxy] [trace=0996baad53a751710daed28f5c01d94e] Attached to MCP daemon 122420 (v0.99.17) for /run/media/imtiazbd/Development/HTML/Nexrox_Digital/diesel-generator
 [2026-11-23T16:18:22.631Z] INFO  [McpServer] [trace=eeda412534405700af2704f58a2646c2] MCP runtime ready: 10/10 built-in (insideRepo=true) + 0 platform tool(s), gate=open, manifest=fetch-failed
 [2026-11-23T16:18:22.641Z] INFO  [McpServer] MCP client connected: antigravity-client/v1.0.0 (unmapped — candidate for CLIENTINFO_AGENTS)
+[2026-11-23T22:38:38.981Z] INFO  [McpCommand] [trace=eeda412534405700af2704f58a2646c2] MCP daemon exited: idle
+[2026-11-24T18:20:34.596Z] INFO  [McpProxy] [trace=6b540c8536fc8de4ff37c6abfa35adf8] Spawned MCP daemon (pid 61111) for /run/media/imtiazbd/Development/HTML/Nexrox_Digital/diesel-generator
+[2026-11-24T18:20:43.557Z] INFO  [UpdateCheck] [trace=b5dbe0aa5c2b611b0fdd09067a29d4ef] Spawned detached update-check refresh (PID: 61377)
+[2026-11-24T18:20:44.631Z] INFO  [StorageFactory] [trace=b5dbe0aa5c2b611b0fdd09067a29d4ef] StorageFactory.create: route=uncutover, projectPath=/run/media/imtiazbd/Development/HTML/Nexrox_Digital/diesel-generator
+[2026-11-24T18:20:47.774Z] INFO  [McpServer] [trace=b5dbe0aa5c2b611b0fdd09067a29d4ef] MCP runtime ready: 10/10 built-in (insideRepo=true) + 0 platform tool(s), gate=open, manifest=fetch-failed
+[2026-11-24T18:20:47.842Z] INFO  [McpDaemon] [trace=b5dbe0aa5c2b611b0fdd09067a29d4ef] MCP daemon listening on /tmp/.jolli-mcp-1000/1b972f7eec247dad.sock (cwd=/run/media/imtiazbd/Development/HTML/Nexrox_Digital/diesel-generator, version=0.99.17)
+[2026-11-24T18:20:47.980Z] INFO  [McpProxy] [trace=6b540c8536fc8de4ff37c6abfa35adf8] Attached to MCP daemon 61111 (v0.99.17) for /run/media/imtiazbd/Development/HTML/Nexrox_Digital/diesel-generator
+[2026-11-24T18:20:48.545Z] INFO  [McpServer] [trace=b5dbe0aa5c2b611b0fdd09067a29d4ef] MCP runtime ready: 10/10 built-in (insideRepo=true) + 0 platform tool(s), gate=open, manifest=fetch-failed
+[2026-11-24T18:20:48.956Z] INFO  [McpServer] MCP client connected: antigravity-client/v1.0.0 (unmapped — candidate for CLIENTINFO_AGENTS)
+[2026-11-24T18:20:58.170Z] INFO  [EnsureGlobalDaemon] [trace=5d294d4e33c670cb89f94bd9b80ec18c] spawned global daemon ensure helper (pid 62170)
+[2026-11-29T14:47:38.065Z] INFO  [McpProxy] [trace=80f3621714e1244d3be2c2f81a1a563c] Spawned MCP daemon (pid 139101) for /run/media/imtiazbd/Development/HTML/Nexrox_Digital/diesel-generator
+[2026-11-29T14:47:39.918Z] INFO  [UpdateCheck] [trace=1912e768575acce0214002f319fa54c0] Spawned detached update-check refresh (PID: 139220)
+[2026-11-29T14:47:40.085Z] INFO  [StorageFactory] [trace=1912e768575acce0214002f319fa54c0] StorageFactory.create: route=uncutover, projectPath=/run/media/imtiazbd/Development/HTML/Nexrox_Digital/diesel-generator
+[2026-11-29T14:47:42.222Z] INFO  [McpServer] [trace=1912e768575acce0214002f319fa54c0] MCP runtime ready: 10/10 built-in (insideRepo=true) + 0 platform tool(s), gate=open, manifest=fetch-failed
+[2026-11-29T14:47:42.231Z] INFO  [McpDaemon] [trace=1912e768575acce0214002f319fa54c0] MCP daemon listening on /tmp/.jolli-mcp-1000/1b972f7eec247dad.sock (cwd=/run/media/imtiazbd/Development/HTML/Nexrox_Digital/diesel-generator, version=0.99.17)
+[2026-11-29T14:47:42.252Z] INFO  [McpProxy] [trace=80f3621714e1244d3be2c2f81a1a563c] Attached to MCP daemon 139101 (v0.99.17) for /run/media/imtiazbd/Development/HTML/Nexrox_Digital/diesel-generator
+[2026-11-29T14:47:42.674Z] INFO  [McpServer] [trace=1912e768575acce0214002f319fa54c0] MCP runtime ready: 10/10 built-in (insideRepo=true) + 0 platform tool(s), gate=open, manifest=fetch-failed
+[2026-11-29T14:47:42.731Z] INFO  [McpServer] MCP client connected: antigravity-client/v1.0.0 (unmapped — candidate for CLIENTINFO_AGENTS)
+[2026-11-29T14:47:44.295Z] INFO  [EnsureGlobalDaemon] [trace=2d46d6bcacbcd9515bb05f6db65c30cf] spawned global daemon ensure helper (pid 139288)
+[2026-11-29T14:48:10.003Z] INFO  [McpProxy] [trace=0333e563f9680083ebad7d5a80632a5a] Attached to MCP daemon 139101 (v0.99.17) for /run/media/imtiazbd/Development/HTML/Nexrox_Digital/diesel-generator
+[2026-11-29T14:48:11.974Z] INFO  [McpServer] [trace=1912e768575acce0214002f319fa54c0] MCP runtime ready: 10/10 built-in (insideRepo=true) + 0 platform tool(s), gate=open, manifest=fetch-failed
+[2026-11-29T14:48:11.994Z] INFO  [McpServer] MCP client connected: antigravity-client/v1.0.0 (unmapped — candidate for CLIENTINFO_AGENTS)

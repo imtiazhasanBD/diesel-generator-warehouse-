@@ -22,6 +22,7 @@ import {
   Sparkles,
 } from "lucide-react";
 import { useModal } from "@/context/ModalContext";
+import MarqueeTicker from "@/components/MarqueeTicker";
 
 // --- SOCIAL SVG ICONS ---
 const IconLinkedIn = () => (
@@ -382,51 +383,7 @@ export default function AboutPage() {
         {/* =========================================================
             SECTION 2: MARQUEE TICKER (Smooth Infinite Scroll)
             ========================================================= */}
-        <section className="bg-gradient-to-r from-primary via-[#E00501] to-primary-dark text-white py-3.5 sm:py-4 overflow-hidden border-y border-red-700/60 shadow-inner select-none">
-          <motion.div
-            animate={{ x: ["0%", "-50%"] }}
-            transition={{
-              duration: 24,
-              ease: "linear",
-              repeat: Infinity,
-            }}
-            className="flex w-max font-heading font-extrabold text-sm sm:text-base tracking-widest uppercase whitespace-nowrap"
-          >
-            {/* Primary Track */}
-            <div className="flex items-center shrink-0">
-              {[
-                "SINCE 2010",
-                "15+ YEARS OF POWER EXCELLENCE",
-                "1,500+ DIESEL GENERATORS DEPLOYED",
-                "GENUINE UK & USA ENGINES",
-                "24/7 SUPPORT ACROSS BANGLADESH",
-                "ISO 9001:2015 CERTIFIED",
-              ].map((item, idx) => (
-                <div key={idx} className="flex items-center gap-6 sm:gap-8 mx-4 sm:mx-6">
-                  <span>{item}</span>
-                  <span className="w-2 h-2 rounded-full bg-white/70 shrink-0" />
-                </div>
-              ))}
-            </div>
-
-            {/* Seamless Duplicate Track for Infinite Loop */}
-            <div className="flex items-center shrink-0" aria-hidden="true">
-              {[
-                "SINCE 2010",
-                "15+ YEARS OF POWER EXCELLENCE",
-                "1,500+ DIESEL GENERATORS DEPLOYED",
-                "GENUINE UK & USA ENGINES",
-                "24/7 SUPPORT ACROSS BANGLADESH",
-                "ISO 9001:2015 CERTIFIED",
-              ].map((item, idx) => (
-                <div key={`dup-${idx}`} className="flex items-center gap-6 sm:gap-8 mx-4 sm:mx-6">
-                  <span>{item}</span>
-                  <span className="w-2 h-2 rounded-full bg-white/70 shrink-0" />
-                </div>
-              ))}
-            </div>
-          </motion.div>
-        </section>
+        <MarqueeTicker />
 
         {/* =========================================================
             SECTION 3: OUR JOURNEY & CAPABILITIES (Exact Framer Layout)

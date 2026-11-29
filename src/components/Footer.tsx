@@ -137,7 +137,7 @@ export default function Footer() {
 
               <div className="space-y-3">
                 <Link
-                  href="/#projects"
+                  href="/projects"
                   className="block text-white/85 hover:text-white transition-colors"
                 >
                   Case Studies
