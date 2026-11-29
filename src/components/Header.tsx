@@ -95,25 +95,18 @@ export default function Header({ onOpenQuote, onOpenSearch, activePath = "" }: H
             >
               Projects
             </Link>
-            {isHome ? (
-              <a
-                href="#load-calculator"
-                onClick={(e) => {
+            <Link
+              href="/#load-calculator"
+              onClick={(e) => {
+                if (isHome) {
                   e.preventDefault();
                   document.getElementById("load-calculator")?.scrollIntoView({ behavior: "smooth" });
-                }}
-                className="hover:text-primary transition-colors cursor-pointer"
-              >
-                Load Calculator
-              </a>
-            ) : (
-              <Link
-                href="/calculator"
-                className={`hover:text-primary transition-colors ${active === "calculator" ? "text-primary font-bold" : ""}`}
-              >
-                Load Calculator
-              </Link>
-            )}
+                }
+              }}
+              className="hover:text-primary transition-colors cursor-pointer"
+            >
+              Load Calculator
+            </Link>
             <Link
               href="/blog"
               className={`hover:text-primary transition-colors ${active === "blog" ? "text-primary font-bold" : ""}`}
@@ -211,27 +204,19 @@ export default function Header({ onOpenQuote, onOpenSearch, activePath = "" }: H
             >
               Projects
             </Link>
-            {isHome ? (
-              <a
-                href="#load-calculator"
-                onClick={(e) => {
+            <Link
+              href="/#load-calculator"
+              onClick={(e) => {
+                setIsMobileMenuOpen(false);
+                if (isHome) {
                   e.preventDefault();
-                  setIsMobileMenuOpen(false);
                   document.getElementById("load-calculator")?.scrollIntoView({ behavior: "smooth" });
-                }}
-                className="block py-1.5 text-slate-800 hover:text-primary transition-colors cursor-pointer"
-              >
-                Load Calculator
-              </a>
-            ) : (
-              <Link
-                href="/calculator"
-                onClick={() => setIsMobileMenuOpen(false)}
-                className={`block py-1.5 transition-colors ${active === "calculator" ? "text-primary font-bold" : "text-slate-800"}`}
-              >
-                Load Calculator
-              </Link>
-            )}
+                }
+              }}
+              className="block py-1.5 text-slate-800 hover:text-primary transition-colors cursor-pointer"
+            >
+              Load Calculator
+            </Link>
             <Link
               href="/blog"
               onClick={() => setIsMobileMenuOpen(false)}
