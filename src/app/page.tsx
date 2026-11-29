@@ -267,6 +267,18 @@ export default function Home() {
   const { openQuote, openSearch } = useModal();
   const [selectedRegion, setSelectedRegion] = useState("Dhaka Division");
 
+  // Ensure cross-page hash links (e.g. /#load-calculator) land cleanly on target section
+  useEffect(() => {
+    const hash = window.location.hash;
+    if (hash) {
+      const targetId = hash.slice(1);
+      const timer = setTimeout(() => {
+        document.getElementById(targetId)?.scrollIntoView({ behavior: "smooth" });
+      }, 250);
+      return () => clearTimeout(timer);
+    }
+  }, []);
+
   // Helper to open quote pre-populated with division
   const openQuoteForLocation = (region: string) => {
     setSelectedRegion(region);
