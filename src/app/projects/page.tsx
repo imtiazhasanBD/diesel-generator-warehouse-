@@ -98,7 +98,7 @@ const PROJECTS_DATA: ProjectItem[] = [
     categoryLabel: "Data Centers & Telecom",
     title: "Tier-III Mission-Critical Backup for Grameenphone Hub",
     location: "Mohakhali, Dhaka",
-    capacity: "4 x 500 kVA N+1 Redundant",
+    capacity: "4 x 500 kVA (N+1)",
     engine: "Baudouin 6M33G (France)",
     highlightMetric: "< 5.8s",
     metricLabel: "Automated Failover Window",
@@ -120,7 +120,7 @@ const PROJECTS_DATA: ProjectItem[] = [
     category: "manufacturing",
     categoryLabel: "Heavy Manufacturing & Steel",
     title: "High-Torque Prime Generation for Heavy Industrial Press",
-    location: "Narayanganj Industrial Belt",
+    location: "Narayanganj",
     capacity: "1250 kVA Heavy Duty",
     engine: "Cummins KTA50-G3 (USA)",
     highlightMetric: "2,800 Nm",
@@ -167,7 +167,7 @@ const PROJECTS_DATA: ProjectItem[] = [
     categoryLabel: "Commercial & Infrastructure",
     title: "Rooftop Commercial Backup for 24-Story City Bank Tower",
     location: "Motijheel, Dhaka",
-    capacity: "400 kVA Acoustic Enclosed",
+    capacity: "400 kVA Acoustic",
     engine: "Baudouin 6M26G (France)",
     highlightMetric: "24 Floors",
     metricLabel: "Vertical Power Distribution",
@@ -189,7 +189,7 @@ const PROJECTS_DATA: ProjectItem[] = [
     category: "manufacturing",
     categoryLabel: "Heavy Manufacturing & Steel",
     title: "Cold Storage Continuous Backup for Northern Agro Hub",
-    location: "Bogura Highway Corridor",
+    location: "Bogura",
     capacity: "350 kVA Weatherproof",
     engine: "Perkins 1506A-E88TAG5 (UK)",
     highlightMetric: "-22°C",
@@ -212,7 +212,7 @@ const PROJECTS_DATA: ProjectItem[] = [
     category: "manufacturing",
     categoryLabel: "Heavy Manufacturing & Steel",
     title: "Rapid Emergency Mobilization for Meghna Cement Kiln",
-    location: "Mongla Port Industrial Zone",
+    location: "Mongla Port",
     capacity: "1000 kVA Mobile Skid",
     engine: "Cummins QST30-G4 (USA)",
     highlightMetric: "18-Hour",
@@ -545,13 +545,13 @@ export default function ProjectsPage() {
           </div>
 
           {/* Sector Filter Tabs */}
-          <div className="flex flex-wrap items-center gap-1.5 bg-slate-100/90 p-1.5 rounded-md border border-slate-200/80 self-start md:self-auto">
+          <div className="flex flex-wrap items-center gap-1 bg-slate-100/90 p-1 rounded-md border border-slate-200/80 self-start md:self-auto shrink-0">
             {SECTORS.map((sec) => (
               <button
                 key={sec.id}
                 type="button"
                 onClick={() => setSelectedSector(sec.id)}
-                className={`px-3 py-1 rounded-sm text-[11px] font-semibold transition-all cursor-pointer ${
+                className={`px-2.5 py-1 rounded-sm text-[11px] font-semibold whitespace-nowrap transition-all cursor-pointer ${
                   selectedSector === sec.id
                     ? "bg-white text-primary shadow-xs font-bold"
                     : "text-slate-600 hover:text-slate-900"
@@ -563,89 +563,52 @@ export default function ProjectsPage() {
           </div>
         </div>
 
-        {/* Projects Showcase Grid (Compact 3-Column Engineering Cards) */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
+        {/* Projects Showcase Grid (Clean 4-Column Minimalist Cards) */}
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5 sm:gap-6">
           {filteredProjects.map((project) => (
             <div
               key={project.id}
               onClick={() => handleDiscussProject(project.title)}
-              className="bg-white rounded-md border border-slate-200/90 hover:border-slate-300 hover:shadow-[0_12px_28px_rgba(15,23,42,0.07)] transition-all duration-300 group flex flex-col overflow-hidden cursor-pointer"
+              className="bg-white rounded-md border border-slate-200/90 hover:border-slate-300 hover:shadow-[0_12px_30px_rgba(15,23,42,0.06)] transition-all duration-300 group flex flex-col overflow-hidden cursor-pointer"
             >
-              {/* Card Photo Header (Compact 16:9 Aspect Ratio) */}
-              <div className="relative h-40 sm:h-44 w-full overflow-hidden bg-slate-900 shrink-0">
+              {/* Clean Photo Header */}
+              <div className="relative aspect-[16/10] w-full overflow-hidden bg-slate-100 shrink-0">
                 <img
                   src={project.image}
                   alt={project.alt}
-                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ease-out"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-950/20 to-black/30" />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/25 via-transparent to-transparent pointer-events-none" />
+                <span className="absolute top-3 left-3 px-2.5 py-1 rounded-xs bg-black/65 backdrop-blur-md text-white text-[10px] font-semibold tracking-wide">
+                  {project.categoryLabel}
+                </span>
+              </div>
 
-                {/* Top Badges (Category & Location) */}
-                <div className="absolute top-2.5 left-2.5 right-2.5 flex items-center justify-between gap-1.5 pointer-events-none">
-                  <span className="inline-block px-2 py-0.5 rounded-xs bg-black/70 backdrop-blur-md text-white font-mono text-[9px] font-bold uppercase tracking-wider border border-white/10 shadow-xs">
-                    {project.categoryLabel}
-                  </span>
-                  <div className="flex items-center gap-1 px-2 py-0.5 rounded-xs bg-black/70 backdrop-blur-md text-slate-200 text-[9.5px] font-medium border border-white/10 shadow-xs">
-                    <MapPin className="w-3 h-3 text-primary shrink-0" />
-                    <span className="truncate max-w-[120px]">{project.location}</span>
+              {/* Clean Minimal Card Body */}
+              <div className="p-5 flex flex-col flex-1 justify-between">
+                <div>
+                  <div className="flex items-center justify-between gap-2 text-[11px] font-sans mb-2">
+                    <span className="font-bold text-primary truncate">{project.capacity}</span>
+                    <span className="text-slate-400 font-medium shrink-0">{project.location}</span>
                   </div>
+
+                  <h3 className="font-heading font-bold text-[15px] text-slate-950 group-hover:text-primary transition-colors leading-snug line-clamp-2 mb-4">
+                    {project.title}
+                  </h3>
                 </div>
 
-                {/* Bottom Signature Metric Badge (Floating on Photo) */}
-                <div className="absolute bottom-2.5 right-2.5 bg-black/80 backdrop-blur-md border border-white/15 rounded-xs px-2.5 py-1 flex items-center gap-2 text-white shadow-sm pointer-events-none">
-                  <div className="text-right">
-                    <span className="block text-[8px] font-mono text-slate-300 uppercase tracking-wider font-semibold">
+                {/* Clean Metric & Action Row */}
+                <div className="pt-3.5 border-t border-slate-100 flex items-center justify-between gap-2 mt-auto">
+                  <div className="min-w-0">
+                    <span className="block text-[10px] text-slate-400 font-medium truncate">
                       {project.metricLabel}
                     </span>
-                    <span className="block font-heading text-xs sm:text-sm font-extrabold text-primary leading-tight tracking-tight">
+                    <span className="font-heading font-extrabold text-sm text-slate-950">
                       {project.highlightMetric}
                     </span>
                   </div>
-                  <div className="w-5 h-5 rounded-full bg-primary/20 border border-primary/30 flex items-center justify-center text-primary shrink-0">
-                    <CheckCircle2 className="w-3 h-3" />
-                  </div>
-                </div>
-              </div>
-
-              {/* Card Body */}
-              <div className="p-4 sm:p-4.5 flex flex-col justify-between flex-1">
-                <div>
-                  {/* Technical Spec Strip */}
-                  <div className="flex items-center gap-1.5 px-2.5 py-1 rounded-xs bg-[#F3F4F6] border border-slate-200/80 text-slate-700 text-[10.5px] font-mono font-semibold mb-2 max-w-full">
-                    <Zap className="w-3 h-3 text-primary shrink-0" />
-                    <span className="truncate">{project.capacity} • {project.engine}</span>
-                  </div>
-
-                  {/* Project Title (Crisp Slate-950 with Red Hover Transition) */}
-                  <h3 className="font-heading font-bold text-sm sm:text-[15px] text-slate-950 group-hover:text-primary transition-colors leading-snug line-clamp-2 min-h-[38px] mb-1.5">
-                    {project.title}
-                  </h3>
-
-                  {/* Solution Narrative Summary */}
-                  <p className="text-[11px] sm:text-xs text-slate-600 leading-relaxed font-normal mb-3 line-clamp-2">
-                    {project.solution}
-                  </p>
-
-                  {/* Key Deliverables (2 Compact Bullets) */}
-                  <div className="space-y-1 pt-2 pb-2.5 border-t border-slate-100 text-[10.5px] text-slate-600">
-                    {project.deliverables.slice(0, 2).map((item, idx) => (
-                      <div key={idx} className="flex items-center gap-1.5 truncate">
-                        <Check className="w-3 h-3 text-primary shrink-0" />
-                        <span className="truncate">{item}</span>
-                      </div>
-                    ))}
-                  </div>
-                </div>
-
-                {/* Footer Action Row */}
-                <div className="pt-2 border-t border-slate-100 flex items-center justify-between text-xs mt-auto">
-                  <span className="font-heading font-bold text-[10.5px] uppercase tracking-wider text-slate-900 group-hover:text-primary transition-colors flex items-center gap-1.5">
-                    <span>Inquire Project</span>
-                    <ArrowRight className="w-3 h-3 text-primary group-hover:translate-x-0.5 transition-transform" />
-                  </span>
-                  <span className="inline-flex items-center gap-1 font-mono text-[9.5px] text-slate-400 font-medium">
-                    <ShieldCheck className="w-3 h-3 text-primary" />
-                    <span>Verified</span>
+                  <span className="w-8 h-8 rounded-sm bg-slate-100 group-hover:bg-primary text-slate-700 group-hover:text-white flex items-center justify-center transition-colors shrink-0">
+                    <ArrowRight className="w-4 h-4 group-hover:translate-x-0.5 transition-transform" />
                   </span>
                 </div>
               </div>

@@ -134,3 +134,23 @@
 [2026-11-29T14:48:10.003Z] INFO  [McpProxy] [trace=0333e563f9680083ebad7d5a80632a5a] Attached to MCP daemon 139101 (v0.99.17) for /run/media/imtiazbd/Development/HTML/Nexrox_Digital/diesel-generator
 [2026-11-29T14:48:11.974Z] INFO  [McpServer] [trace=1912e768575acce0214002f319fa54c0] MCP runtime ready: 10/10 built-in (insideRepo=true) + 0 platform tool(s), gate=open, manifest=fetch-failed
 [2026-11-29T14:48:11.994Z] INFO  [McpServer] MCP client connected: antigravity-client/v1.0.0 (unmapped — candidate for CLIENTINFO_AGENTS)
+[2026-11-29T23:22:42.649Z] INFO  [McpCommand] [trace=1912e768575acce0214002f319fa54c0] MCP daemon exited: idle
+[2026-11-30T09:23:09.983Z] INFO  [McpProxy] [trace=15c39abe0a30965c863e5e45fb10f7b1] Spawned MCP daemon (pid 99952) for /run/media/imtiazbd/Development/HTML/Nexrox_Digital/diesel-generator
+[2026-11-30T09:23:11.538Z] INFO  [StorageFactory] [trace=20025bbf06652d571fb8fad5b5242240] StorageFactory.create: route=uncutover, projectPath=/run/media/imtiazbd/Development/HTML/Nexrox_Digital/diesel-generator
+[2026-11-30T09:23:13.284Z] INFO  [McpServer] [trace=20025bbf06652d571fb8fad5b5242240] MCP runtime ready: 10/10 built-in (insideRepo=true) + 0 platform tool(s), gate=open, manifest=fetch-failed
+[2026-11-30T09:23:13.290Z] INFO  [McpDaemon] [trace=20025bbf06652d571fb8fad5b5242240] MCP daemon listening on /tmp/.jolli-mcp-1000/1b972f7eec247dad.sock (cwd=/run/media/imtiazbd/Development/HTML/Nexrox_Digital/diesel-generator, version=0.99.17)
+[2026-11-30T09:23:13.337Z] INFO  [McpProxy] [trace=15c39abe0a30965c863e5e45fb10f7b1] Attached to MCP daemon 99952 (v0.99.17) for /run/media/imtiazbd/Development/HTML/Nexrox_Digital/diesel-generator
+[2026-11-30T09:23:13.762Z] INFO  [McpServer] [trace=20025bbf06652d571fb8fad5b5242240] MCP runtime ready: 10/10 built-in (insideRepo=true) + 0 platform tool(s), gate=open, manifest=fetch-failed
+[2026-11-30T09:23:13.853Z] INFO  [McpServer] MCP client connected: antigravity-client/v1.0.0 (unmapped — candidate for CLIENTINFO_AGENTS)
+[2026-11-30T09:23:31.185Z] INFO  [McpProxy] [trace=f16c72074cc0245c9cd15c9d71106267] Attached to MCP daemon 99952 (v0.99.17) for /run/media/imtiazbd/Development/HTML/Nexrox_Digital/diesel-generator
+[2026-11-30T09:23:33.187Z] INFO  [McpServer] [trace=20025bbf06652d571fb8fad5b5242240] MCP runtime ready: 10/10 built-in (insideRepo=true) + 0 platform tool(s), gate=open, manifest=fetch-failed
+[2026-11-30T09:23:33.197Z] INFO  [McpServer] MCP client connected: antigravity-client/v1.0.0 (unmapped — candidate for CLIENTINFO_AGENTS)
+[2026-11-30T09:28:47.338Z] INFO  [McpProxy] [trace=eca87409ff90e5f9ef5afe5526f21086] Attached to MCP daemon 99952 (v0.99.17) for /run/media/imtiazbd/Development/HTML/Nexrox_Digital/diesel-generator
+[2026-11-30T09:28:49.236Z] INFO  [McpServer] [trace=20025bbf06652d571fb8fad5b5242240] MCP runtime ready: 10/10 built-in (insideRepo=true) + 0 platform tool(s), gate=open, manifest=fetch-failed
+[2026-11-30T09:28:49.253Z] INFO  [McpServer] MCP client connected: antigravity-client/v1.0.0 (unmapped — candidate for CLIENTINFO_AGENTS)
+[2026-11-30T09:28:50.039Z] INFO  [McpProxy] [trace=8d61fe571eb27a5c4bb6a7ca92569b83] Attached to MCP daemon 99952 (v0.99.17) for /run/media/imtiazbd/Development/HTML/Nexrox_Digital/diesel-generator
+[2026-11-30T09:28:50.500Z] INFO  [McpServer] [trace=20025bbf06652d571fb8fad5b5242240] MCP runtime ready: 10/10 built-in (insideRepo=true) + 0 platform tool(s), gate=open, manifest=fetch-failed
+[2026-11-30T09:28:50.541Z] INFO  [McpServer] MCP client connected: antigravity-client/v1.0.0 (unmapped — candidate for CLIENTINFO_AGENTS)
+[2026-11-30T09:28:51.592Z] INFO  [McpProxy] [trace=cf6ce7a270464547bd81345fc8cc2bb8] Attached to MCP daemon 99952 (v0.99.17) for /run/media/imtiazbd/Development/HTML/Nexrox_Digital/diesel-generator
+[2026-11-30T09:28:52.097Z] INFO  [McpServer] [trace=20025bbf06652d571fb8fad5b5242240] MCP runtime ready: 10/10 built-in (insideRepo=true) + 0 platform tool(s), gate=open, manifest=fetch-failed
+[2026-11-30T09:28:52.108Z] INFO  [McpServer] MCP client connected: antigravity-client/v1.0.0 (unmapped — candidate for CLIENTINFO_AGENTS)
