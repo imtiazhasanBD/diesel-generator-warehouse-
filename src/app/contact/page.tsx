@@ -203,11 +203,6 @@ export default function ContactPage() {
                     <span>Direct Warehouse Stock &amp; Engineering</span>
                   </div>
 
-                  {/* Section Tag */}
-                  <div className="font-mono text-xs text-slate-400 font-bold uppercase tracking-widest mb-4">
-                    // GET IN TOUCH //
-                  </div>
-
                   {/* Main Display Headline matching Site Typography */}
                   <h1 className="font-heading text-4xl sm:text-6xl lg:text-7xl font-bold tracking-tight text-slate-950 leading-[1.02] mb-6">
                     Let’s <span className="text-primary relative inline-block">work</span>
@@ -257,8 +252,8 @@ export default function ContactPage() {
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-8 pt-8 border-t border-slate-200/80">
                   {/* Col A: Contact us on */}
                   <div>
-                    <h3 className="font-mono text-xs font-bold text-primary uppercase tracking-widest mb-3">
-                      // Contact us on //
+                    <h3 className="font-heading text-xs font-bold text-slate-500 uppercase tracking-wider mb-3">
+                      Contact us on
                     </h3>
                     <div className="space-y-2 text-sm text-slate-800">
                       <div>
@@ -292,8 +287,8 @@ export default function ContactPage() {
 
                   {/* Col B: Find us */}
                   <div>
-                    <h3 className="font-mono text-xs font-bold text-primary uppercase tracking-widest mb-3">
-                      // Find us //
+                    <h3 className="font-heading text-xs font-bold text-slate-500 uppercase tracking-wider mb-3">
+                      Find us
                     </h3>
                     <div className="space-y-3 text-[13px] text-slate-600 leading-snug font-sans">
                       <p>
@@ -475,9 +470,10 @@ export default function ContactPage() {
           <div className="max-w-[1400px] mx-auto px-6 sm:px-10 mb-8">
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
               <div>
-                <span className="font-mono text-xs font-bold text-primary uppercase tracking-widest block mb-1">
-                  // CERTIFIED OEM ALLIANCES //
-                </span>
+                <div className="inline-flex items-center gap-2.5 text-xs sm:text-[13px] font-bold text-slate-900 tracking-tight mb-2.5">
+                  <span className="w-8 h-[3.5px] bg-primary rounded-sm inline-block" />
+                  <span>Certified OEM Alliances</span>
+                </div>
                 <h3 className="font-heading text-2xl sm:text-3xl font-bold text-slate-950 tracking-tight">
                   Authentic International Powertrains
                 </h3>
@@ -534,9 +530,10 @@ export default function ContactPage() {
           <div className="max-w-[1400px] mx-auto px-6 sm:px-10">
             {/* Header */}
             <div className="max-w-3xl mb-14">
-              <span className="font-mono text-xs font-bold text-primary uppercase tracking-widest block mb-2">
-                // REGIONAL HUBS & STOCKYARDS //
-              </span>
+              <div className="inline-flex items-center gap-2.5 text-xs sm:text-[13px] font-bold text-slate-900 tracking-tight mb-3">
+                <span className="w-8 h-[3.5px] bg-primary rounded-sm inline-block" />
+                <span>Regional Hubs &amp; Stockyards</span>
+              </div>
               <h2 className="font-heading text-3xl sm:text-5xl lg:text-[56px] font-bold text-slate-950 leading-[1.05] tracking-tight mb-4">
                 Visit our showrooms &amp; heavy testing facilities
               </h2>
@@ -683,9 +680,10 @@ export default function ContactPage() {
               
               {/* Left Column: Logistics Capabilities */}
               <div className="lg:col-span-5">
-                <span className="font-mono text-xs font-bold text-primary uppercase tracking-widest block mb-2">
-                  // NATIONWIDE LOGISTICS NETWORK //
-                </span>
+                <div className="inline-flex items-center gap-2.5 text-xs sm:text-[13px] font-bold text-slate-900 tracking-tight mb-3">
+                  <span className="w-8 h-[3.5px] bg-primary rounded-sm inline-block" />
+                  <span>Nationwide Logistics Network</span>
+                </div>
                 <h2 className="font-heading text-3xl sm:text-5xl lg:text-[56px] font-bold text-slate-950 leading-[1.05] tracking-tight mb-5">
                   Direct crane delivery across all 64 districts
                 </h2>
@@ -855,9 +853,10 @@ export default function ContactPage() {
           <div className="max-w-[1000px] mx-auto px-6 sm:px-10">
             {/* Heading */}
             <div className="text-center mb-14">
-              <span className="font-mono text-xs font-bold text-primary uppercase tracking-widest block mb-2">
-                // BUYER ASSURANCE //
-              </span>
+              <div className="inline-flex items-center gap-2.5 text-xs sm:text-[13px] font-bold text-slate-900 tracking-tight mb-3 justify-center">
+                <span className="w-8 h-[3.5px] bg-primary rounded-sm inline-block" />
+                <span>Buyer Assurance</span>
+              </div>
               <h2 className="font-heading text-3xl sm:text-4xl lg:text-5xl font-bold text-slate-950 tracking-tight mb-3">
                 Frequently Asked Questions
               </h2>
