@@ -642,9 +642,6 @@ export default function Home() {
                   <span className="w-8 h-[3.5px] bg-primary rounded-sm inline-block" />
                   <span>Who we are</span>
                 </div>
-                <div className="font-mono text-xs text-slate-400 font-bold uppercase tracking-widest mb-4">
-                  // WHO WE ARE //
-                </div>
 
                 {/* Team Avatar Cluster + 10+ Experts Badge */}
                 <div className="flex items-center gap-3.5 mb-5 mx-auto lg:mx-0">
@@ -788,9 +785,6 @@ export default function Home() {
                 <div className="inline-flex items-center gap-2.5 text-xs sm:text-[13px] font-bold text-slate-900 tracking-tight">
                   <span className="w-8 h-[3.5px] bg-primary rounded-sm inline-block" />
                   <span>Our Capabilities</span>
-                </div>
-                <div className="font-mono text-xs text-slate-400 font-bold uppercase tracking-widest mb-1">
-                  // OUR CAPABILITIES //
                 </div>
                 <h2 className="font-heading text-3xl sm:text-4xl lg:text-[46px] font-bold text-slate-950 tracking-[-0.025em] leading-[1.08]">
                   Scalable <span className="text-primary">capabilities</span><br />

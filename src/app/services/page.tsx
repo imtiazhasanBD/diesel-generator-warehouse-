@@ -328,14 +328,9 @@ export default function ServicesPage() {
           {/* Badge & Title Block */}
           <div className="max-w-4xl">
             {/* Category Accent Line matching Home Hero */}
-            <div className="inline-flex items-center gap-2.5 text-xs sm:text-[13px] font-bold text-slate-900 tracking-tight mb-3">
+            <div className="inline-flex items-center gap-2.5 text-xs sm:text-[13px] font-bold text-slate-900 tracking-tight mb-4">
               <span className="w-8 h-[3.5px] bg-primary rounded-sm inline-block" />
               <span>Turnkey Engineering &amp; Lifecycle Support</span>
-            </div>
-
-            {/* Section Tag */}
-            <div className="font-mono text-xs text-slate-400 font-bold uppercase tracking-widest mb-4">
-              // SERVICES &amp; MAINTENANCE //
             </div>
 
             <h1 className="font-heading text-4xl sm:text-6xl lg:text-7xl font-bold tracking-tight text-slate-950 leading-[1.02] mb-6">
@@ -458,9 +453,6 @@ export default function ServicesPage() {
               <span className="w-8 h-[3.5px] bg-primary rounded-sm inline-block" />
               <span>Full Lifecycle Capabilities</span>
             </div>
-            <div className="font-mono text-xs text-slate-400 font-bold uppercase tracking-widest">
-              // CORE SERVICES //
-            </div>
             <h2 className="font-heading text-3xl sm:text-4xl lg:text-[46px] font-bold text-slate-950 tracking-[-0.025em] leading-[1.08] pt-1">
               Core Industrial <span className="text-primary">Engineering Services</span>
             </h2>
@@ -533,8 +525,8 @@ export default function ServicesPage() {
 
                   {/* Key Deliverables List */}
                   <div className="space-y-2 pb-5 border-b border-slate-100">
-                    <span className="font-mono text-[10px] text-slate-400 font-bold uppercase tracking-wider block">
-                      // ENGINEERING DELIVERABLES //
+                    <span className="font-heading text-[11px] text-slate-400 font-bold uppercase tracking-wider block">
+                      Engineering Deliverables
                     </span>
                     {service.deliverables.slice(0, 3).map((item, idx) => (
                       <div key={idx} className="flex items-start gap-2 text-xs text-slate-700">
@@ -592,12 +584,9 @@ export default function ServicesPage() {
 
         <div className="relative z-10 max-w-[1400px] mx-auto px-6 sm:px-10">
           <div className="max-w-2xl mb-14 sm:mb-16">
-            <div className="inline-flex items-center gap-2 px-3 py-1 bg-white/10 backdrop-blur-md rounded-xs border border-white/15 text-[11px] font-mono font-bold tracking-widest uppercase text-white mb-3">
+            <div className="inline-flex items-center gap-2 px-3 py-1 bg-white/10 backdrop-blur-md rounded-xs border border-white/15 text-[11px] font-mono font-bold tracking-widest uppercase text-white mb-4">
               <span className="w-2 h-2 rounded-full bg-primary animate-pulse" />
               <span>STANDARD OPERATING PROCEDURE</span>
-            </div>
-            <div className="font-mono text-xs text-primary font-bold uppercase tracking-widest mb-3">
-              // ENGINEERING METHODOLOGY //
             </div>
             <h2 className="font-heading text-3xl sm:text-4xl lg:text-5xl font-bold text-white tracking-[-0.025em] leading-[1.08]">
               Our 4-Step Engineering Delivery Method
@@ -672,12 +661,9 @@ export default function ServicesPage() {
       <section id="amc-tiers" className="py-16 sm:py-24 max-w-[1400px] mx-auto px-6 sm:px-10 w-full">
         {/* Header */}
         <div className="text-center max-w-2xl mx-auto mb-12 sm:mb-16">
-          <div className="inline-flex items-center gap-2.5 text-xs sm:text-[13px] font-bold text-slate-900 tracking-tight mb-2 justify-center">
+          <div className="inline-flex items-center gap-2.5 text-xs sm:text-[13px] font-bold text-slate-900 tracking-tight mb-3 justify-center">
             <span className="w-8 h-[3.5px] bg-primary rounded-sm inline-block" />
             <span>Guaranteed Uptime</span>
-          </div>
-          <div className="font-mono text-xs text-slate-400 font-bold uppercase tracking-widest mb-3">
-            // ANNUAL MAINTENANCE CONTRACTS //
           </div>
           <h2 className="font-heading text-3xl sm:text-4xl lg:text-[46px] font-bold text-slate-950 tracking-[-0.025em] leading-[1.08]">
             Annual Maintenance <span className="text-primary">Contracts (AMC)</span>
@@ -750,11 +736,11 @@ export default function ServicesPage() {
                 {/* Features List */}
                 <div className="space-y-3 mb-8">
                   <span
-                    className={`font-mono text-[10px] font-bold uppercase tracking-wider block ${
+                    className={`font-heading text-[11px] font-bold uppercase tracking-wider block ${
                       tier.popular ? "text-slate-400" : "text-slate-400"
                     }`}
                   >
-                    // INCLUDED COVERAGE //
+                    Included Coverage
                   </span>
                   {tier.features.map((feat, fIdx) => (
                     <div key={fIdx} className="flex items-start gap-2.5 text-xs">
@@ -801,12 +787,9 @@ export default function ServicesPage() {
       <section className="py-16 sm:py-24 bg-white border-t border-slate-200/90">
         <div className="max-w-[1080px] mx-auto px-6 sm:px-10">
           <div className="text-center max-w-xl mx-auto mb-12 sm:mb-16">
-            <div className="inline-flex items-center gap-2.5 text-xs sm:text-[13px] font-bold text-slate-900 tracking-tight mb-2 justify-center">
+            <div className="inline-flex items-center gap-2.5 text-xs sm:text-[13px] font-bold text-slate-900 tracking-tight mb-3 justify-center">
               <span className="w-8 h-[3.5px] bg-primary rounded-sm inline-block" />
               <span>Technical FAQ</span>
-            </div>
-            <div className="font-mono text-xs text-slate-400 font-bold uppercase tracking-widest mb-3">
-              // FREQUENTLY ASKED QUESTIONS //
             </div>
             <h2 className="font-heading text-3xl sm:text-4xl lg:text-[46px] font-bold text-slate-950 tracking-[-0.025em] leading-[1.08]">
               Frequently Asked <span className="text-primary">Questions</span>
@@ -880,12 +863,9 @@ export default function ServicesPage() {
 
         <div className="relative z-10 max-w-[1400px] mx-auto px-6 sm:px-10 flex flex-col lg:flex-row lg:items-center justify-between gap-8">
           <div className="max-w-2xl space-y-3">
-            <div className="inline-flex items-center gap-2 px-3 py-1 bg-white/10 backdrop-blur-md rounded-xs border border-white/15 text-[11px] font-mono font-bold tracking-widest uppercase text-white mb-2">
+            <div className="inline-flex items-center gap-2 px-3 py-1 bg-white/10 backdrop-blur-md rounded-xs border border-white/15 text-[11px] font-mono font-bold tracking-widest uppercase text-white mb-3">
               <span className="w-2 h-2 rounded-full bg-primary animate-pulse" />
               <span>24/7 DIESEL GENERATOR ENGINEERING DESK</span>
-            </div>
-            <div className="font-mono text-xs text-primary font-bold uppercase tracking-widest mb-2">
-              // POWER UPTIME ASSURANCE //
             </div>
             <h2 className="font-heading text-3xl sm:text-4xl lg:text-5xl font-bold text-white tracking-[-0.025em] leading-[1.08]">
               Ready to secure 100% power uptime for your facility?

@@ -289,14 +289,9 @@ export default function ProjectsPage() {
           {/* Badge & Title Block */}
           <div className="max-w-4xl">
             {/* Category Accent Line matching Home Hero */}
-            <div className="inline-flex items-center gap-2.5 text-xs sm:text-[13px] font-bold text-slate-900 tracking-tight mb-3">
+            <div className="inline-flex items-center gap-2.5 text-xs sm:text-[13px] font-bold text-slate-900 tracking-tight mb-4">
               <span className="w-8 h-[3.5px] bg-primary rounded-sm inline-block" />
               <span>Turnkey Deployments &amp; Engineering Case Studies</span>
-            </div>
-
-            {/* Section Tag */}
-            <div className="font-mono text-xs text-slate-400 font-bold uppercase tracking-widest mb-4">
-              // PROVEN POWER DELIVERIES //
             </div>
 
             <h1 className="font-heading text-4xl sm:text-6xl lg:text-7xl font-bold tracking-tight text-slate-950 leading-[1.02] mb-6">
@@ -432,9 +427,6 @@ export default function ProjectsPage() {
               </div>
 
               <div className="absolute bottom-4 left-4 right-4 sm:bottom-6 sm:left-6 sm:right-6 text-white pointer-events-none">
-                <span className="font-mono text-[11px] text-slate-300 uppercase tracking-widest block mb-1">
-                  // APEX SPINNING &amp; WEAVING MILLS LTD. //
-                </span>
                 <h3 className="font-heading text-xl sm:text-2xl lg:text-3xl font-bold leading-tight">
                   3,000 kVA Triple-Synchronized Prime Power Installation
                 </h3>
@@ -533,9 +525,6 @@ export default function ProjectsPage() {
               <span className="w-8 h-[3.5px] bg-primary rounded-sm inline-block" />
               <span>Proven Industrial Deliveries</span>
             </div>
-            <div className="font-mono text-xs text-slate-400 font-bold uppercase tracking-widest">
-              // CASE STUDIES ARCHIVE //
-            </div>
             <h2 className="font-heading text-2xl sm:text-3xl lg:text-4xl font-bold text-slate-950 tracking-[-0.025em] leading-[1.1] pt-1">
               Verified Project <span className="text-primary">Deliveries &amp; Case Studies</span>
             </h2>
@@ -626,12 +615,9 @@ export default function ProjectsPage() {
 
         <div className="relative z-10 max-w-[1400px] mx-auto px-6 sm:px-10">
           <div className="max-w-2xl mb-12 sm:mb-16">
-            <div className="inline-flex items-center gap-2 px-3 py-1 bg-white/10 backdrop-blur-md rounded-xs border border-white/15 text-[11px] font-mono font-bold tracking-widest uppercase text-white mb-3">
+            <div className="inline-flex items-center gap-2 px-3 py-1 bg-white/10 backdrop-blur-md rounded-xs border border-white/15 text-[11px] font-mono font-bold tracking-widest uppercase text-white mb-4">
               <span className="w-2 h-2 rounded-full bg-primary animate-pulse" />
               <span>INDUSTRY SPECIFIC ARCHITECTURE</span>
-            </div>
-            <div className="font-mono text-xs text-primary font-bold uppercase tracking-widest mb-3">
-              // ENGINEERING SPECIALIZATIONS //
             </div>
             <h2 className="font-heading text-3xl sm:text-4xl lg:text-5xl font-bold text-white tracking-[-0.025em] leading-[1.08]">
               Engineered for Your Industry&apos;s Exact Load Profile
@@ -702,12 +688,9 @@ export default function ProjectsPage() {
           ========================================================================= */}
       <section className="py-16 sm:py-24 max-w-[1400px] mx-auto px-6 sm:px-10 w-full">
         <div className="text-center max-w-xl mx-auto mb-12 sm:mb-16">
-          <div className="inline-flex items-center gap-2.5 text-xs sm:text-[13px] font-bold text-slate-900 tracking-tight mb-2 justify-center">
+          <div className="inline-flex items-center gap-2.5 text-xs sm:text-[13px] font-bold text-slate-900 tracking-tight mb-3 justify-center">
             <span className="w-8 h-[3.5px] bg-primary rounded-sm inline-block" />
             <span>Client Endorsements</span>
-          </div>
-          <div className="font-mono text-xs text-slate-400 font-bold uppercase tracking-widest mb-3">
-            // ENGINEERING TESTIMONIALS //
           </div>
           <h2 className="font-heading text-3xl sm:text-4xl lg:text-[46px] font-bold text-slate-950 tracking-[-0.025em] leading-[1.08]">
             Trusted by Bangladesh&apos;s <span className="text-primary">Leading Plants</span>
@@ -787,12 +770,9 @@ export default function ProjectsPage() {
 
         <div className="relative z-10 max-w-[1400px] mx-auto px-6 sm:px-10 flex flex-col lg:flex-row lg:items-center justify-between gap-8">
           <div className="max-w-2xl space-y-3">
-            <div className="inline-flex items-center gap-2 px-3 py-1 bg-white/10 backdrop-blur-md rounded-xs border border-white/15 text-[11px] font-mono font-bold tracking-widest uppercase text-white mb-2">
+            <div className="inline-flex items-center gap-2 px-3 py-1 bg-white/10 backdrop-blur-md rounded-xs border border-white/15 text-[11px] font-mono font-bold tracking-widest uppercase text-white mb-3">
               <span className="w-2 h-2 rounded-full bg-primary animate-pulse" />
               <span>CUSTOM FACILITY SIZING &amp; EPC FEASIBILITY</span>
-            </div>
-            <div className="font-mono text-xs text-primary font-bold uppercase tracking-widest mb-2">
-              // POWER YOUR INDUSTRIAL EXPANSION //
             </div>
             <h2 className="font-heading text-3xl sm:text-4xl lg:text-5xl font-bold text-white tracking-[-0.025em] leading-[1.08]">
               Have a demanding facility power requirement?
