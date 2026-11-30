@@ -242,9 +242,51 @@ const SECTORS = [
   { id: "commercial", label: "Commercial Towers" },
 ];
 
+// --- SECTOR ENGINEERING PROFILES ---
+const SECTOR_PROFILES = [
+  {
+    title: "Textiles & RMG",
+    spec: "350% Inrush Tolerant",
+    typicalRating: "800 – 3,000 kVA Paralleled",
+    coreSetup: "Heavy-Flywheel Engines & Digital AVRs",
+    desc: "High-inertia spinning frames and circular knitting lines trigger heavy startup spikes. We pair oversized alternators with load-dependent synchronizing panels to keep looms running smoothly.",
+    image: "/assets/images/hero-gen.jpg",
+    caption: "Synchronized twin 1500 kVA prime generation — Ashulia Textile Belt",
+  },
+  {
+    title: "Pharma Cleanrooms",
+    spec: "Zero Voltage Sag",
+    typicalRating: "500 – 1,600 kVA Standby",
+    coreSetup: "Sub-6s AMF & Hospital-Grade Silencers",
+    desc: "Sterile bottling and HVAC cleanroom zones cannot tolerate power dips over 150ms. Our dual-transfer switchgear and residential exhaust mufflers hold noise below 68 dBA.",
+    image: "/assets/images/commercial-white.jpg",
+    caption: "Acoustic ultra-silent healthcare & sterile enclosure — Tongi & Gulshan",
+  },
+  {
+    title: "Data Centers & Banks",
+    spec: "Tier-III N+1 Ready",
+    typicalRating: "400 – 2,000 kVA Redundant",
+    coreSetup: "PMG Excitation & Deep Sea 8610 MKII",
+    desc: "Rectifier banks and UPS arrays create non-linear harmonic loads. We deploy PMG brushless alternators, dual fuel lines, and remote telemetry for uninterrupted Tier-III availability.",
+    image: "/assets/images/project-green.jpg",
+    caption: "N+1 redundant telecom & data center bay — Mohakhali, Dhaka",
+  },
+  {
+    title: "Commercial High-Rises",
+    spec: "BNBC Fire Compliant",
+    typicalRating: "250 – 1,000 kVA Acoustic",
+    coreSetup: "Spring Vibration Dampers & Vertical Busducts",
+    desc: "Basement and rooftop city installations demand minimal structural vibration and strict fire safety. Every unit ships with seismic spring isolators, dual-wall fuel lines, and rockwool canopies.",
+    image: "/assets/images/yellow-silent.jpg",
+    caption: "Weatherproof rooftop & basement commercial backup — Motijheel, Dhaka",
+  },
+];
+
 export default function ProjectsPage() {
   const { openQuote } = useModal();
   const [selectedSector, setSelectedSector] = useState<string>("all");
+  const [activeProfileIdx, setActiveProfileIdx] = useState<number>(0);
+  const activeProfile = SECTOR_PROFILES[activeProfileIdx];
 
   const filteredProjects =
     selectedSector === "all"
@@ -607,78 +649,144 @@ export default function ProjectsPage() {
       </section>
 
       {/* =========================================================================
-          SECTION 4: SECTOR ENGINEERING MATRIX
+          SECTION 4: SECTOR ENGINEERING MATRIX (HUMANISTIC EDITORIAL SHOWCASE)
           ========================================================================= */}
-      <section className="py-16 sm:py-24 bg-[#0E1014] text-white border-y border-slate-800 relative overflow-hidden">
-        {/* Subtle Radial Ambient Glow */}
-        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[700px] bg-primary/[0.04] rounded-full blur-[160px] pointer-events-none" />
-
-        <div className="relative z-10 max-w-[1400px] mx-auto px-6 sm:px-10">
-          <div className="max-w-2xl mb-12 sm:mb-16">
-            <div className="inline-flex items-center gap-2 px-3 py-1 bg-white/10 backdrop-blur-md rounded-xs border border-white/15 text-[11px] font-mono font-bold tracking-widest uppercase text-white mb-4">
-              <span className="w-2 h-2 rounded-full bg-primary animate-pulse" />
-              <span>INDUSTRY SPECIFIC ARCHITECTURE</span>
+      <section className="py-16 sm:py-24 bg-[#F4F5F7] border-y border-slate-200/90">
+        <div className="max-w-[1400px] mx-auto px-6 sm:px-10">
+          {/* Editorial 2-Column Header Lockup */}
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-12 items-end mb-12 sm:mb-14">
+            <div className="lg:col-span-7">
+              <div className="inline-flex items-center gap-2.5 text-xs sm:text-[13px] font-bold text-slate-900 tracking-tight mb-3">
+                <span className="w-8 h-[3.5px] bg-primary rounded-sm inline-block" />
+                <span>Sector Engineering</span>
+              </div>
+              <h2 className="font-heading text-3xl sm:text-4xl lg:text-[46px] font-bold text-slate-950 tracking-[-0.025em] leading-[1.08]">
+                Engineered for your industry&apos;s{" "}
+                <span className="text-primary">exact load profile</span>
+              </h2>
             </div>
-            <h2 className="font-heading text-3xl sm:text-4xl lg:text-5xl font-bold text-white tracking-[-0.025em] leading-[1.08]">
-              Engineered for Your Industry&apos;s Exact Load Profile
-            </h2>
-            <p className="text-sm sm:text-base text-slate-300 mt-3 leading-relaxed font-normal">
-              Every sector exhibits unique electrical characteristics. Here is how our engineering team tailors genset configurations to prevent shutdowns.
-            </p>
+            <div className="lg:col-span-5">
+              <p className="text-sm sm:text-base text-slate-600 leading-relaxed font-normal">
+                Every facility deals with different motor starting currents, harmonic distortion, and sound limits. Explore how our field engineers configure each deployment.
+              </p>
+            </div>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-            {[
-              {
-                icon: Factory,
-                title: "Textiles & RMG",
-                metric: "350% Inrush Tolerant",
-                desc: "High-inertia spinning and circular knitting lines require heavy engine flywheels and digital AVRs to absorb sudden loom motor startup spikes without tripping.",
-              },
-              {
-                icon: Activity,
-                title: "Pharma Cleanrooms",
-                metric: "Zero Voltage Sag",
-                desc: "Class-A pharmaceutical sterilization demands sub-6s AMF automatic transfers, PMG excitation, and hospital silencers keeping noise under 68 dBA.",
-              },
-              {
-                icon: Cpu,
-                title: "Data Centers & Banks",
-                metric: "Tier-III N+1 Ready",
-                desc: "Paralleling switchgear with Deep Sea 8610 MKII controllers, dual independent busways, and 24/7 GSM telemetry ensuring 100% cloud server uptime.",
-              },
-              {
-                icon: Building2,
-                title: "Commercial High-Rises",
-                metric: "BNBC Fire Code Compliant",
-                desc: "Rooftop acoustic installations engineered with seismic vibration dampers, dual-wall fuel lines, and dedicated elevator emergency evacuation feeds.",
-              },
-            ].map((mat, idx) => (
-              <div
-                key={idx}
-                className="bg-white/[0.03] hover:bg-white/[0.06] border border-white/10 p-6 sm:p-7 rounded-md transition-all duration-300 flex flex-col justify-between group"
-              >
-                <div>
-                  <div className="w-10 h-10 rounded-sm bg-white/5 border border-white/10 flex items-center justify-center text-primary mb-5 group-hover:scale-105 transition-transform">
-                    <mat.icon className="w-5 h-5" />
-                  </div>
-                  <h3 className="font-heading text-lg font-bold text-white mb-2 leading-tight">
-                    {mat.title}
-                  </h3>
-                  <span className="font-mono text-xs text-primary font-bold uppercase tracking-wider block mb-3">
-                    {mat.metric}
-                  </span>
-                  <p className="text-xs sm:text-sm text-slate-400 font-normal leading-relaxed">
-                    {mat.desc}
+          {/* Humanistic Asymmetric Split Showcase */}
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-stretch">
+            {/* Left Column: Clean Interactive Numbered Rows */}
+            <div className="lg:col-span-6 flex flex-col justify-between space-y-3">
+              {SECTOR_PROFILES.map((profile, idx) => {
+                const isActive = activeProfileIdx === idx;
+                return (
+                  <button
+                    key={profile.title}
+                    type="button"
+                    onClick={() => setActiveProfileIdx(idx)}
+                    className={`w-full text-left p-5 sm:p-6 rounded-md border transition-all duration-200 cursor-pointer flex items-start gap-4 sm:gap-5 ${
+                      isActive
+                        ? "bg-white border-slate-300 shadow-[0_8px_24px_rgba(15,23,42,0.06)] border-l-[3px] border-l-primary"
+                        : "bg-white/50 hover:bg-white border-slate-200/80 text-slate-700"
+                    }`}
+                  >
+                    <span
+                      className={`font-heading text-xl sm:text-2xl font-bold leading-none pt-0.5 shrink-0 transition-colors ${
+                        isActive ? "text-primary" : "text-slate-300"
+                      }`}
+                    >
+                      {String(idx + 1).padStart(2, "0")}
+                    </span>
+                    <div className="flex-1 min-w-0">
+                      <div className="flex flex-wrap items-center justify-between gap-2 mb-1.5">
+                        <h3 className="font-heading text-base sm:text-lg font-bold text-slate-950 leading-tight">
+                          {profile.title}
+                        </h3>
+                        <span
+                          className={`text-[11px] font-semibold px-2.5 py-0.5 rounded-xs ${
+                            isActive
+                              ? "bg-primary/10 text-primary"
+                              : "bg-slate-100 text-slate-500"
+                          }`}
+                        >
+                          {profile.spec}
+                        </span>
+                      </div>
+                      <p className="text-xs sm:text-[13.5px] text-slate-600 leading-relaxed font-normal">
+                        {profile.desc}
+                      </p>
+                    </div>
+                  </button>
+                );
+              })}
+            </div>
+
+            {/* Right Column: Real Site Photography & Field Notes Card */}
+            <div className="lg:col-span-6 bg-white rounded-md border border-slate-200/90 shadow-sm overflow-hidden flex flex-col">
+              <div className="relative h-64 sm:h-72 lg:h-[320px] w-full overflow-hidden bg-slate-900 shrink-0">
+                <AnimatePresence mode="wait">
+                  <motion.img
+                    key={activeProfile.title}
+                    src={activeProfile.image}
+                    alt={activeProfile.title}
+                    initial={{ opacity: 0.4, scale: 1.03 }}
+                    animate={{ opacity: 1, scale: 1 }}
+                    exit={{ opacity: 0.4 }}
+                    transition={{ duration: 0.3 }}
+                    className="w-full h-full object-cover"
+                  />
+                </AnimatePresence>
+                <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/15 to-transparent pointer-events-none" />
+                <div className="absolute bottom-4 left-5 right-5 text-white pointer-events-none">
+                  <p className="text-xs sm:text-[13px] font-medium text-white/90">
+                    {activeProfile.caption}
                   </p>
                 </div>
+              </div>
 
-                <div className="mt-6 pt-4 border-t border-white/10 flex items-center gap-1.5 text-[11px] font-mono text-slate-400">
-                  <CheckCircle2 className="w-3.5 h-3.5 text-primary shrink-0" />
-                  <span>DGW Certified Standard</span>
+              <div className="p-6 sm:p-8 flex-1 flex flex-col justify-between">
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-5 pb-6 border-b border-slate-100">
+                  <div>
+                    <span className="text-[11px] font-semibold uppercase tracking-wider text-slate-400 block mb-1">
+                      Typical Capacity Range
+                    </span>
+                    <span className="font-heading font-bold text-sm sm:text-base text-slate-950">
+                      {activeProfile.typicalRating}
+                    </span>
+                  </div>
+                  <div>
+                    <span className="text-[11px] font-semibold uppercase tracking-wider text-slate-400 block mb-1">
+                      Recommended Configuration
+                    </span>
+                    <span className="font-heading font-bold text-sm sm:text-base text-slate-950">
+                      {activeProfile.coreSetup}
+                    </span>
+                  </div>
+                </div>
+
+                <div className="pt-6 flex flex-wrap items-center justify-between gap-4">
+                  <div>
+                    <span className="text-xs text-slate-500 block">
+                      Need sizing calculations for {activeProfile.title.toLowerCase()}?
+                    </span>
+                    <span className="font-heading font-bold text-sm text-slate-950">
+                      Speak directly with a DGW sector engineer
+                    </span>
+                  </div>
+                  <button
+                    type="button"
+                    onClick={() => handleDiscussProject(`${activeProfile.title} Load Profile`)}
+                    className="framer-btn-dark cursor-pointer"
+                  >
+                    <span className="font-heading font-bold text-xs uppercase tracking-wider">
+                      Consult Engineer
+                    </span>
+                    <div className="btn-arrow-box">
+                      <ArrowRight className="w-3.5 h-3.5 text-white" />
+                    </div>
+                  </button>
                 </div>
               </div>
-            ))}
+            </div>
           </div>
         </div>
       </section>

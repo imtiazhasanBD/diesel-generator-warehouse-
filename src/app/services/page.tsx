@@ -279,10 +279,56 @@ const SERVICE_FAQS = [
   },
 ];
 
+// --- 4-STEP ENGINEERING DELIVERY METHOD ---
+const METHODOLOGY_STEPS = [
+  {
+    step: "01",
+    tag: "Day 1 · On-Site Audit",
+    title: "Site Audit & Electrical Survey",
+    desc: "Certified electrical engineers deploy calibrated power analyzers to record peak motor-starting inrush currents, phase imbalance, and existing earthing resistance.",
+    milestone: "Digital Load & Harmonic Profile",
+    deliverable: "Signed kVA Sizing & Fuel Audit",
+    image: "/assets/images/services/service_framer_14.webp",
+    caption: "Field electrical audit & digital analyzer telemetry — Dhaka Industrial Belt",
+  },
+  {
+    step: "02",
+    tag: "Day 2–3 · CAD & Civil",
+    title: "3D CAD & Foundation Specs",
+    desc: "Our design desk prepares single-line diagrams (SLD), exhaust back-pressure heat calculations, acoustic louver clearances, and reinforced inertia concrete pad drawings.",
+    milestone: "SLD & Exhaust Thermal Routing",
+    deliverable: "BNBC-Compliant Civil & Cable Plan",
+    image: "/assets/images/services/service_framer_2.webp",
+    caption: "Custom foundation slab & acoustic enclosure fabrication blueprint",
+  },
+  {
+    step: "03",
+    tag: "Day 4–6 · Commissioning",
+    title: "Rigging & Precision Commissioning",
+    desc: "Specialized crane rigging, seismic spring isolator mounting, laser alternator alignment, pressurized fuel piping, and Deep Sea ATS synchronization termination.",
+    milestone: "Crane Rigging & ATS Synchronization",
+    deliverable: "Laser-Aligned Busbar Connection",
+    image: "/assets/images/services/service_framer_13.webp",
+    caption: "Multi-genset paralleling busbar & motorized ACB integration",
+  },
+  {
+    step: "04",
+    tag: "Day 7 · 110% Load Test",
+    title: "100% Load Handover & SLA",
+    desc: "We run progressive resistive load bank tests up to 110% overload, train your plant operators on fault recovery, and enroll the unit into 24/7 hotline dispatch.",
+    milestone: "ISO 8528 Resistive Load Verification",
+    deliverable: "Witnessed Test Certificate & SLA",
+    image: "/assets/images/services/service_framer_3.webp",
+    caption: "Live 100% resistive load bank certification prior to facility sign-off",
+  },
+];
+
 export default function ServicesPage() {
   const { openQuote } = useModal();
   const [activeCategory, setActiveCategory] = useState<string>("all");
   const [openFaqIndex, setOpenFaqIndex] = useState<number | null>(0);
+  const [activeStepIdx, setActiveStepIdx] = useState<number>(0);
+  const activeStep = METHODOLOGY_STEPS[activeStepIdx];
 
   // Filtered Services List
   const filteredServices =
@@ -576,81 +622,144 @@ export default function ServicesPage() {
       </section>
 
       {/* =========================================================================
-          SECTION 3: THE 4-STEP DGW ENGINEERING METHODOLOGY
+          SECTION 3: THE 4-STEP DGW ENGINEERING METHODOLOGY (HUMANISTIC SHOWCASE)
           ========================================================================= */}
-      <section className="py-16 sm:py-24 bg-[#0E1014] text-white border-y border-slate-800 relative overflow-hidden">
-        {/* Subtle Background Radial Accent */}
-        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[700px] bg-primary/[0.04] rounded-full blur-[160px] pointer-events-none" />
-
-        <div className="relative z-10 max-w-[1400px] mx-auto px-6 sm:px-10">
-          <div className="max-w-2xl mb-14 sm:mb-16">
-            <div className="inline-flex items-center gap-2 px-3 py-1 bg-white/10 backdrop-blur-md rounded-xs border border-white/15 text-[11px] font-mono font-bold tracking-widest uppercase text-white mb-4">
-              <span className="w-2 h-2 rounded-full bg-primary animate-pulse" />
-              <span>STANDARD OPERATING PROCEDURE</span>
+      <section className="py-16 sm:py-24 bg-[#F4F5F7] border-y border-slate-200/90">
+        <div className="max-w-[1400px] mx-auto px-6 sm:px-10">
+          {/* Editorial 2-Column Header Lockup */}
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-12 items-end mb-12 sm:mb-14">
+            <div className="lg:col-span-7">
+              <div className="inline-flex items-center gap-2.5 text-xs sm:text-[13px] font-bold text-slate-900 tracking-tight mb-3">
+                <span className="w-8 h-[3.5px] bg-primary rounded-sm inline-block" />
+                <span>Standard Operating Procedure</span>
+              </div>
+              <h2 className="font-heading text-3xl sm:text-4xl lg:text-[46px] font-bold text-slate-950 tracking-[-0.025em] leading-[1.08]">
+                Our 4-step engineering{" "}
+                <span className="text-primary">delivery method</span>
+              </h2>
             </div>
-            <h2 className="font-heading text-3xl sm:text-4xl lg:text-5xl font-bold text-white tracking-[-0.025em] leading-[1.08]">
-              Our 4-Step Engineering Delivery Method
-            </h2>
-            <p className="text-sm sm:text-base text-slate-300 mt-3 leading-relaxed font-normal">
-              Every generator project adheres to strict ISO and BNBC engineering benchmarks to guarantee total power integrity before final site sign-off.
-            </p>
+            <div className="lg:col-span-5">
+              <p className="text-sm sm:text-base text-slate-600 leading-relaxed font-normal">
+                Every generator installation adheres to strict ISO 8528 and BNBC engineering benchmarks from initial electrical survey through final 110% load bank handover.
+              </p>
+            </div>
           </div>
 
-          {/* 4-Step Grid */}
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-            {[
-              {
-                step: "01",
-                icon: Compass,
-                title: "Site Audit & Electrical Survey",
-                desc: "Certified electrical engineers deploy digital power analyzers to measure peak inductive motor inrush currents and harmonic distortion on-site.",
-              },
-              {
-                step: "02",
-                icon: Layers,
-                title: "3D CAD & Foundation Specs",
-                desc: "We generate complete single-line diagrams (SLD), exhaust thermal routing calculations, and civil inertia foundation drawings.",
-              },
-              {
-                step: "03",
-                icon: Wrench,
-                title: "Rigging & Precision Commissioning",
-                desc: "Heavy crane placement, laser shaft alignment, anti-vibration damping, fuel line pressure integrity test, and ATS panel termination.",
-              },
-              {
-                step: "04",
-                icon: ShieldCheck,
-                title: "100% Load Handover & SLA",
-                desc: "Full resistive load bank testing to 110% rating, operator safety training, factory compliance certificates, and 24/7 hotline onboarding.",
-              },
-            ].map((st, idx) => (
-              <div
-                key={idx}
-                className="bg-white/[0.03] hover:bg-white/[0.06] border border-white/10 p-6 sm:p-7 rounded-md transition-all duration-300 flex flex-col justify-between group"
-              >
-                <div>
-                  <div className="flex items-center justify-between mb-6">
-                    <span className="font-mono text-2xl font-extrabold text-primary">
+          {/* Humanistic Asymmetric Split Showcase */}
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-stretch">
+            {/* Left Column: Numbered Interactive Engineering Stages */}
+            <div className="lg:col-span-6 flex flex-col justify-between space-y-3">
+              {METHODOLOGY_STEPS.map((st, idx) => {
+                const isActive = activeStepIdx === idx;
+                return (
+                  <button
+                    key={st.step}
+                    type="button"
+                    onClick={() => setActiveStepIdx(idx)}
+                    className={`w-full text-left p-5 sm:p-6 rounded-md border transition-all duration-200 cursor-pointer flex items-start gap-4 sm:gap-5 ${
+                      isActive
+                        ? "bg-white border-slate-300 shadow-[0_8px_24px_rgba(15,23,42,0.06)] border-l-[3px] border-l-primary"
+                        : "bg-white/50 hover:bg-white border-slate-200/80 text-slate-700"
+                    }`}
+                  >
+                    <span
+                      className={`font-heading text-xl sm:text-2xl font-bold leading-none pt-0.5 shrink-0 transition-colors ${
+                        isActive ? "text-primary" : "text-slate-300"
+                      }`}
+                    >
                       {st.step}
                     </span>
-                    <div className="w-10 h-10 rounded-sm bg-white/5 border border-white/10 flex items-center justify-center text-slate-300 group-hover:text-primary transition-colors">
-                      <st.icon className="w-5 h-5" />
+                    <div className="flex-1 min-w-0">
+                      <div className="flex flex-wrap items-center justify-between gap-2 mb-1.5">
+                        <h3 className="font-heading text-base sm:text-lg font-bold text-slate-950 leading-tight">
+                          {st.title}
+                        </h3>
+                        <span
+                          className={`text-[11px] font-semibold px-2.5 py-0.5 rounded-xs ${
+                            isActive
+                              ? "bg-primary/10 text-primary"
+                              : "bg-slate-100 text-slate-500"
+                          }`}
+                        >
+                          {st.tag}
+                        </span>
+                      </div>
+                      <p className="text-xs sm:text-[13.5px] text-slate-600 leading-relaxed font-normal">
+                        {st.desc}
+                      </p>
                     </div>
-                  </div>
-                  <h3 className="font-heading text-lg font-bold text-white mb-2 leading-tight">
-                    {st.title}
-                  </h3>
-                  <p className="text-xs sm:text-sm text-slate-400 leading-relaxed">
-                    {st.desc}
+                  </button>
+                );
+              })}
+            </div>
+
+            {/* Right Column: Real Site Visual & Handover Details Card */}
+            <div className="lg:col-span-6 bg-white rounded-md border border-slate-200/90 shadow-sm overflow-hidden flex flex-col">
+              <div className="relative h-64 sm:h-72 lg:h-[320px] w-full overflow-hidden bg-slate-900 shrink-0">
+                <AnimatePresence mode="wait">
+                  <motion.img
+                    key={activeStep.step}
+                    src={activeStep.image}
+                    alt={activeStep.title}
+                    initial={{ opacity: 0.4, scale: 1.03 }}
+                    animate={{ opacity: 1, scale: 1 }}
+                    exit={{ opacity: 0.4 }}
+                    transition={{ duration: 0.3 }}
+                    className="w-full h-full object-cover"
+                  />
+                </AnimatePresence>
+                <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/15 to-transparent pointer-events-none" />
+                <div className="absolute bottom-4 left-5 right-5 text-white pointer-events-none">
+                  <p className="text-xs sm:text-[13px] font-medium text-white/90">
+                    {activeStep.caption}
                   </p>
                 </div>
+              </div>
 
-                <div className="mt-6 pt-4 border-t border-white/10 flex items-center gap-1.5 text-[11px] font-mono text-slate-400">
-                  <CheckCircle2 className="w-3.5 h-3.5 text-primary shrink-0" />
-                  <span>ISO 9001:2015 Process</span>
+              <div className="p-6 sm:p-8 flex-1 flex flex-col justify-between">
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-5 pb-6 border-b border-slate-100">
+                  <div>
+                    <span className="text-[11px] font-semibold uppercase tracking-wider text-slate-400 block mb-1">
+                      Engineering Milestone
+                    </span>
+                    <span className="font-heading font-bold text-sm sm:text-base text-slate-950">
+                      {activeStep.milestone}
+                    </span>
+                  </div>
+                  <div>
+                    <span className="text-[11px] font-semibold uppercase tracking-wider text-slate-400 block mb-1">
+                      Stage Sign-Off Deliverable
+                    </span>
+                    <span className="font-heading font-bold text-sm sm:text-base text-slate-950">
+                      {activeStep.deliverable}
+                    </span>
+                  </div>
+                </div>
+
+                <div className="pt-6 flex flex-wrap items-center justify-between gap-4">
+                  <div>
+                    <span className="text-xs text-slate-500 block">
+                      Ready to start with Step 01 at your facility?
+                    </span>
+                    <span className="font-heading font-bold text-sm text-slate-950">
+                      Book a free on-site engineering survey
+                    </span>
+                  </div>
+                  <button
+                    type="button"
+                    onClick={() => handleRequestService("On-Site Engineering Survey (4-Step Method)")}
+                    className="framer-btn-dark cursor-pointer"
+                  >
+                    <span className="font-heading font-bold text-xs uppercase tracking-wider">
+                      Schedule Site Survey
+                    </span>
+                    <div className="btn-arrow-box">
+                      <ArrowRight className="w-3.5 h-3.5 text-white" />
+                    </div>
+                  </button>
                 </div>
               </div>
-            ))}
+            </div>
           </div>
         </div>
       </section>
